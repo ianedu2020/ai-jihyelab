@@ -10,6 +10,7 @@
 | `index.html` | 메인 페이지 (연구소 소개, 강의 이력, 교육과정, FAQ, 문의) |
 | `instructor.html` | 김지혜 강사 소개와 이력 |
 | `contact.html` | 교육 문의 양식 (Google Forms로 접수) |
+| `materials.html` | 강의자료 모음 (수업 교안 링크) |
 | `instructor.jpg` | 강사 프로필 사진 |
 | `original-brand-icon.svg` | 파비콘 (로고) |
 
