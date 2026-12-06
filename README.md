@@ -13,6 +13,9 @@
 | `materials.html` | 강의자료 모음 (수업 교안 링크) |
 | `instructor.jpg` | 강사 프로필 사진 |
 | `original-brand-icon.svg` | 파비콘 (로고) |
+| `robots.txt` | 검색·AI 크롤러 허용 및 사이트맵 위치 안내 |
+| `sitemap.xml` | 검색엔진용 페이지 목록 |
+| `llms.txt` | AI 검색엔진용 사이트 요약 (기관·강사·교육 분야·출강 이력·페이지 안내) |
 
 ## 수정 방법
 
@@ -25,4 +28,5 @@
 - CSS는 각 HTML 파일 안의 `<style>` 블록에 들어 있습니다. 별도 CSS 파일은 없습니다.
 - 글꼴(Pretendard)만 외부 CDN(jsDelivr)에서 불러옵니다.
 - 문의 양식은 `contact.html` 안의 Google Forms 주소로 전송됩니다.
+- 각 페이지 머리말에 description·canonical·Open Graph 태그가, `index.html`과 `instructor.html`에는 JSON-LD 구조화 데이터(EducationalOrganization·FAQPage·Person)가 들어 있습니다. FAQ 문구를 고치면 `index.html`의 FAQPage 스키마도 함께 고쳐 주세요.
 - 모든 링크가 상대 경로(`index.html`, `instructor.html` 등)라서 그대로 배포해도 그대로 동작합니다.

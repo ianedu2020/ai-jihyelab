@@ -1,0 +1,5 @@
+# 이안테크 AI지혜연구소 — 모든 크롤러 허용
+User-agent: *
+Allow: /
+
+Sitemap: https://ai-jihyelab.vercel.app/sitemap.xml
