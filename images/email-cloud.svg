@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+<title id="title">클라우드 파일을 메일에 넣는 방법 그림</title><desc id="desc">Google Drive 또는 네이버 MYBOX에서 파일을 골라 이메일에 첨부하는 흐름</desc>
+<rect width="1000" height="330" rx="24" fill="#eef5ff"/>
+<text x="50" y="58" font-family="Malgun Gothic, sans-serif" font-size="27" font-weight="700" fill="#17345f">보관한 파일을 이메일에 넣어요</text>
+<g font-family="Malgun Gothic, sans-serif" text-anchor="middle"><rect x="45" y="100" width="263" height="150" rx="20" fill="#fff" stroke="#b9cbed" stroke-width="3"/><text x="176" y="155" font-size="24" font-weight="700" fill="#2452a2">① 파일 보관함</text><text x="176" y="197" font-size="20" fill="#4c6387">Drive 또는 MYBOX</text>
+<rect x="368" y="100" width="263" height="150" rx="20" fill="#fff" stroke="#b9cbed" stroke-width="3"/><text x="499" y="155" font-size="24" font-weight="700" fill="#2452a2">② 파일 선택</text><text x="499" y="197" font-size="20" fill="#4c6387">사진·문서 고르기</text>
+<rect x="691" y="100" width="263" height="150" rx="20" fill="#fff" stroke="#b9cbed" stroke-width="3"/><text x="822" y="155" font-size="24" font-weight="700" fill="#2452a2">③ 메일에 넣기</text><text x="822" y="197" font-size="20" fill="#4c6387">첨부·공유 확인</text></g>
+<path d="M318 175h37m-15-13 15 13-15 13M641 175h37m-15-13 15 13-15 13" fill="none" stroke="#3569e8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="50" y="295" font-family="Malgun Gothic, sans-serif" font-size="18" fill="#526987">보내기 전에 받는 사람이 파일을 볼 수 있는지 확인하세요.</text>
+</svg>

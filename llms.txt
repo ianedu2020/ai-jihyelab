@@ -36,6 +36,8 @@
 - [김지혜 강사 소개](https://ai-jihyelab.vercel.app/instructor.html): 강사 경력과 전체 강의 이력, 자격
 - [교육 문의](https://ai-jihyelab.vercel.app/contact.html): 기관·기업 교육 문의 양식
 - [강의자료](https://ai-jihyelab.vercel.app/materials.html): 수업 교안 모음 (ACA 2기, 캔바 2027 달력, 구글 플로우 AI 영상·동물 쇼츠)
+- [컴퓨터 기초 교안 · 생활AI 컴교실](https://ai-jihyelab.vercel.app/class.html): 마우스·타자·인터넷·파일 저장·AI 활용·스마트폰을 순서대로 직접 연습하는 무료 기초 학습 교안
+- [스마트폰 기초 교안](https://ai-jihyelab.vercel.app/smartphone.html): 스마트폰 기본 조작과 생활 속 활용을 단계별로 익히는 교안
 
 ## 연락
 - 이메일: cswisdom@naver.com

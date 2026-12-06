@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" role="img" aria-labelledby="title desc">
+<title id="title">마우스 잡는 법</title><desc id="desc">왼쪽 버튼에는 검지, 오른쪽 버튼에는 중지, 가운데 휠은 검지로 굴리는 마우스 그림</desc>
+<rect width="460" height="340" rx="25" fill="#f4f8ff"/>
+<path d="M230 31c-71 0-122 49-122 125v57c0 74 48 119 122 119s122-45 122-119v-57c0-76-51-125-122-125z" fill="#fff" stroke="#26456b" stroke-width="5"/>
+<path d="M108 157c0-76 51-125 122-125v121z" fill="#d9f6ed"/><path d="M230 32c71 0 122 49 122 125l-122-4z" fill="#ffe6de"/>
+<path d="M230 32v296M108 155h244" stroke="#26456b" stroke-width="4" fill="none"/>
+<rect x="214" y="89" width="32" height="68" rx="16" fill="#ffcd69" stroke="#b86b21" stroke-width="3"/>
+<g font-family="Malgun Gothic, sans-serif" text-anchor="middle" font-weight="700"><circle cx="165" cy="96" r="22" fill="#12836a"/><text x="165" y="104" font-size="23" fill="#fff">1</text><circle cx="296" cy="96" r="22" fill="#d35e40"/><text x="296" y="104" font-size="23" fill="#fff">2</text><circle cx="230" cy="192" r="19" fill="#a26616"/><text x="230" y="199" font-size="19" fill="#fff">3</text><text x="164" y="134" font-size="20" fill="#115646">왼쪽 버튼</text><text x="296" y="134" font-size="20" fill="#9d3c28">오른쪽 버튼</text><text x="230" y="226" font-size="19" fill="#70450e">휠</text><text x="230" y="279" font-size="20" fill="#314b70">손바닥은 가볍게 올려요</text></g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="title desc">
+<title id="title">이메일 쓰기 순서 그림</title><desc id="desc">받는 사람, 제목, 내용, 첨부파일, 보내기 순서로 입력하는 메일 작성 화면</desc>
+<rect width="1000" height="360" rx="24" fill="#eef5ff"/>
+<rect x="28" y="25" width="944" height="310" rx="18" fill="#fff" stroke="#cbdaf3" stroke-width="3"/>
+<rect x="28" y="25" width="944" height="58" rx="18" fill="#dfeaff"/><rect x="28" y="64" width="944" height="19" fill="#dfeaff"/>
+<text x="60" y="64" font-family="Malgun Gothic, sans-serif" font-size="25" font-weight="700" fill="#17345f">✉ 새 메일 쓰기</text>
+<g font-family="Malgun Gothic, sans-serif" font-size="20" fill="#17345f">
+<text x="58" y="127" font-weight="700">① 받는 사람</text><text x="58" y="179" font-weight="700">② 제목</text><text x="58" y="231" font-weight="700">③ 내용</text>
+</g>
+<g fill="#f8fbff" stroke="#a9c2e9" stroke-width="2"><rect x="220" y="98" width="705" height="39" rx="8"/><rect x="220" y="150" width="705" height="39" rx="8"/><rect x="220" y="202" width="705" height="64" rx="8"/></g>
+<g font-family="Malgun Gothic, sans-serif" font-size="18" fill="#647897"><text x="237" y="125">받을 사람의 이메일 주소</text><text x="237" y="177">메일의 제목</text><text x="237" y="228">전하고 싶은 말을 적으세요</text></g>
+<rect x="220" y="282" width="170" height="38" rx="10" fill="#eaf2ff" stroke="#7ca1e6"/><text x="243" y="308" font-family="Malgun Gothic, sans-serif" font-size="18" font-weight="700" fill="#2452a2">④ 📎 파일 첨부</text>
+<rect x="746" y="278" width="178" height="44" rx="11" fill="#3569e8"/><text x="792" y="307" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#fff">⑤ 보내기</text>
+</svg>
