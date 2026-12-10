@@ -14,8 +14,9 @@
 *{box-sizing:border-box}
 body{margin:0;background:#EDEDED;font-family:'Noto Sans KR',sans-serif;color:var(--ink);font-size:20px;line-height:1.55}
 .top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--ink);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 16px}
-.top b{color:var(--red);margin-right:auto;font-size:17px}
+.top a.brand{color:var(--red);margin-right:auto;font-size:17px;font-weight:900;border:0;padding:0;background:none}
 .top a{font-size:16px;font-weight:700;color:var(--ink);text-decoration:none;border:2px solid var(--ink);border-radius:999px;padding:4px 12px;background:#fff}
+.top a.home{background:#102b51;border-color:#102b51;color:#fff}
 .top button{font:inherit;font-size:16px;font-weight:700;border:0;border-radius:999px;padding:6px 14px;background:var(--red);color:#fff;cursor:pointer}
 main{max-width:860px;margin:0 auto;padding:16px}
 section{background:#fff;border-radius:18px;padding:32px 28px;margin:0 0 18px;scroll-margin-top:70px}
@@ -56,19 +57,16 @@ th{background:var(--gray)}
 .pick a b{display:block;font-size:21px;color:var(--red)}
 footer{text-align:center;font-size:16px;color:#555;padding:10px 0 30px}
 footer a{color:var(--red);font-weight:700}
-.home-bar{background:#102b51;padding:8px 16px;text-align:center}
-.home-btn{display:inline-block;background:#fff;color:#102b51;font-weight:900;font-size:17px;text-decoration:none;border-radius:999px;padding:6px 18px}
-.home-btn:hover{background:#eef4ff}
 @media (max-width:600px){section{padding:24px 18px}body{font-size:19px}}
-@media print{body{background:#fff}.home-bar,.top,footer .noprint{display:none}main{max-width:none;padding:0}section{border-radius:0;margin:0;break-after:page;padding:0 0 10px}}
+@media print{body{background:#fff}.top,footer .noprint{display:none}main{max-width:none;padding:0}section{border-radius:0;margin:0;break-after:page;padding:0 0 10px}}
 </style>
 </head>
 <body>
-<div class="home-bar"><a href="https://ai-jihyelab.vercel.app/" class="home-btn">🏠 AI지혜연구소 홈페이지 바로가기</a></div>
 <nav class="top" aria-label="바로가기">
-<b>유튜브 크리에이터 되기</b>
+<a class="brand" href="#top" title="처음으로">유튜브 크리에이터 되기</a>
 <a href="#s1">채널</a><a href="#s2">촬영</a><a href="#a">편집 A</a><a href="#b">B</a><a href="#c">C</a><a href="#d">D</a><a href="#up">올리기</a>
 <button type="button" onclick="window.print()">인쇄하기</button>
+<a class="home" href="https://ai-jihyelab.vercel.app/">홈으로</a>
 </nav>
 <main>
 
