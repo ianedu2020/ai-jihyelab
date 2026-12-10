@@ -14,12 +14,28 @@
 .mat-tag{display:inline-block;background:#edf2ff;color:#245eea;font-size:12px;font-weight:750;border-radius:999px;padding:4px 11px;margin-bottom:12px}
 .mat-card h3{font-size:19px;letter-spacing:-.04em;margin:0 0 6px;color:#172b45}
 .mat-card p{color:#607287;font-size:14px;line-height:1.7;margin:0}
-.mat-arrow{flex:none;width:26px;height:26px;color:#c6d2e2;transition:color .2s}
+.mat-arrow{flex:none;width:20px;height:20px;color:#c6d2e2;transition:color .2s}
 .mat-card:hover .mat-arrow{color:#245eea}
 nav>div a.current{color:#245eea}
 nav>div a.current:hover{color:#1a47b8}
+.mat-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 40px}
+.mat-search{flex:1 1 260px;max-width:360px;font:inherit;font-size:16px;padding:12px 16px;border:1px solid #c6d2e2;border-radius:10px;background:#fff}
+.mat-search:focus{outline:2px solid #245eea;border-color:#245eea}
+.mat-chips{display:flex;flex-wrap:wrap;gap:8px}
+.mat-chip{font:inherit;font-size:15px;font-weight:700;color:#34465e;background:#fff;border:1px solid #c6d2e2;border-radius:999px;padding:8px 16px;cursor:pointer}
+.mat-chip b{color:#245eea;margin-left:5px}
+.mat-chip[aria-pressed="true"]{background:#245eea;border-color:#245eea;color:#fff}
+.mat-chip[aria-pressed="true"] b{color:#cfe0ff}
+.mat-group h2 .cnt{font-size:14px;font-weight:700;color:#627387;background:#f0f4fa;border-radius:999px;padding:2px 10px}
+.mat-card{flex-direction:column;justify-content:space-between}
+.mat-card h3{font-size:20px;line-height:1.4}
+.mat-card p{font-size:15px}
+.mat-open{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #edf1f6;font-size:14px;font-weight:700;color:#245eea}
+.mat-open small{font-size:12px;font-weight:600;color:#8a99ab}
+.mat-empty{color:#627387;font-size:16px;padding:30px 0}
+@media(max-width:700px){.mat-chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px}.mat-chip{flex:none}.mat-search{max-width:none}}
 @media(max-width:700px){.materials-main{padding:60px 20px 76px}.materials-head{margin-bottom:40px}.mat-card{padding:22px}}
-</style><link rel="icon" type="image/svg+xml" href="original-brand-icon.svg"></head><body><nav><a href="index.html" class="brand" aria-label="이안테크 AI지혜연구소 홈"><span class="brand-symbol"><svg viewBox="0 0 160 160" aria-hidden="true"><path d="M12 139V54L65 15l34 25v39L65 54 43 71v48z" fill="#102b51"/><path d="M70 140V102l31-22v40z" fill="#102b51"/><path d="M113 51l31-22v90l-31 21z" fill="#145ab5"/><path d="M112 21l18-12 18 12-18 13zM46 88l20-14 20 14-20 14z" fill="#145ab5"/></svg><span>이안테크</span></span><span class="brand-name">AI지혜연구소</span></a><div><a href="about.html">연구소 소개</a><a href="instructor.html">강사 소개</a><a href="courses.html">교육과정</a><a href="materials.html" class="current" aria-current="page">강의자료</a><a href="experience.html">강의 이력</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">교육 문의</a><a href="https://blog.naver.com/jihyelab" target="_blank" rel="noopener noreferrer">블로그 ↗</a><a href="class.html">친절한 지혜쌤</a></div></nav><main class="materials-main"><div class="materials-head"><div class="eyebrow"><span></span> CLASS MATERIALS</div><h1>AI·디지털 교육 강의자료</h1><p>수업에서 사용한 교안을 바로 열어볼 수 있습니다. 외부 교안은 새 창에서 열립니다.</p></div><div id="list"></div></main><footer><div class="inner"><b>이안테크 AI지혜연구소</b><br>대표 김지혜 · 사업자등록번호 357-07-01767 · cswisdom@naver.com<br><a href="class.html">친절한 지혜쌤의 생활AI 컴교실</a> · <a href="https://blog.naver.com/jihyelab">블로그</a> · <a href="https://www.youtube.com/@Ianeduai">유튜브</a></div></footer>
+</style><link rel="icon" type="image/svg+xml" href="original-brand-icon.svg"></head><body><nav><a href="index.html" class="brand" aria-label="이안테크 AI지혜연구소 홈"><span class="brand-symbol"><svg viewBox="0 0 160 160" aria-hidden="true"><path d="M12 139V54L65 15l34 25v39L65 54 43 71v48z" fill="#102b51"/><path d="M70 140V102l31-22v40z" fill="#102b51"/><path d="M113 51l31-22v90l-31 21z" fill="#145ab5"/><path d="M112 21l18-12 18 12-18 13zM46 88l20-14 20 14-20 14z" fill="#145ab5"/></svg><span>이안테크</span></span><span class="brand-name">AI지혜연구소</span></a><div><a href="about.html">연구소 소개</a><a href="instructor.html">강사 소개</a><a href="courses.html">교육과정</a><a href="materials.html" class="current" aria-current="page">강의자료</a><a href="experience.html">강의 이력</a><a href="faq.html">자주 묻는 질문</a><a href="contact.html">교육 문의</a><a href="https://blog.naver.com/jihyelab" target="_blank" rel="noopener noreferrer">블로그 ↗</a><a href="class.html">친절한 지혜쌤</a></div></nav><main class="materials-main"><div class="materials-head"><div class="eyebrow"><span></span> CLASS MATERIALS</div><h1>AI·디지털 교육 강의자료</h1><p>수업에서 사용한 교안을 바로 열어볼 수 있습니다. 외부 교안은 새 창에서 열립니다.</p></div><div class="mat-tools"><input class="mat-search" id="q" type="search" placeholder="자료 찾기 (예: 캔바, 유튜브)" aria-label="강의자료 검색"><div class="mat-chips" id="chips" role="group" aria-label="분야 고르기"></div></div><div id="list"></div></main><footer><div class="inner"><b>이안테크 AI지혜연구소</b><br>대표 김지혜 · 사업자등록번호 357-07-01767 · cswisdom@naver.com<br><a href="class.html">친절한 지혜쌤의 생활AI 컴교실</a> · <a href="https://blog.naver.com/jihyelab">블로그</a> · <a href="https://www.youtube.com/@Ianeduai">유튜브</a></div></footer>
 <script>
 // 새 교안은 이 목록에 한 줄씩 추가합니다. group은 묶음 제목입니다.
 var MATERIALS=[
@@ -35,11 +51,32 @@ var MATERIALS=[
 var arrow='<svg class="mat-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>';
 var groups=[];
 MATERIALS.forEach(function(m){var g=m.group||'교안';if(groups.indexOf(g)<0)groups.push(g);});
-document.getElementById('list').innerHTML=groups.map(function(g){
-  var cards=MATERIALS.filter(function(m){return (m.group||'교안')===g;}).map(function(m){
-    return '<a class="mat-card" href="'+m.url+'"'+(m.url.indexOf('http')===0?' target="_blank" rel="noopener noreferrer"':'')+'><div><span class="mat-tag">'+m.course+'</span><h3>'+m.title+'</h3><p>'+m.desc+'</p></div>'+arrow+'</a>';
+var cur='전체';
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function render(){
+  var q=(document.getElementById('q').value||'').trim().toLowerCase();
+  var html=groups.filter(function(g){return cur==='전체'||cur===g;}).map(function(g){
+    var list=MATERIALS.filter(function(m){return (m.group||'교안')===g&&(!q||(m.title+' '+m.desc+' '+m.course+' '+g).toLowerCase().indexOf(q)>=0);});
+    if(!list.length)return '';
+    var cards=list.map(function(m){
+      var ext=m.url.indexOf('http')===0;
+      return '<a class="mat-card" href="'+m.url+'"'+(ext?' target="_blank" rel="noopener noreferrer"':'')+'><div><span class="mat-tag">'+esc(m.course)+'</span><h3>'+esc(m.title)+'</h3><p>'+esc(m.desc)+'</p></div><div class="mat-open"><span>교안 열기</span>'+(ext?'<small>새 창</small>':'')+arrow+'</div></a>';
+    }).join('');
+    return '<section class="mat-group"><h2>'+esc(g)+' <span class="cnt">'+list.length+'</span></h2><div class="mat-grid">'+cards+'</div></section>';
   }).join('');
-  return '<section class="mat-group"><h2>'+g+'</h2><div class="mat-grid">'+cards+'</div></section>';
+  document.getElementById('list').innerHTML=html||'<p class="mat-empty">찾는 자료가 없어요. 다른 낱말로 찾아보세요.</p>';
+}
+var chipNames=['전체'].concat(groups);
+document.getElementById('chips').innerHTML=chipNames.map(function(g){
+  var n=g==='전체'?MATERIALS.length:MATERIALS.filter(function(m){return (m.group||'교안')===g;}).length;
+  return '<button type="button" class="mat-chip" data-g="'+esc(g)+'" aria-pressed="'+(g===cur)+'">'+esc(g)+'<b>'+n+'</b></button>';
 }).join('');
+document.getElementById('chips').addEventListener('click',function(e){
+  var b=e.target.closest('.mat-chip');if(!b)return;cur=b.getAttribute('data-g');
+  Array.prototype.forEach.call(this.querySelectorAll('.mat-chip'),function(x){x.setAttribute('aria-pressed',x===b);});
+  render();
+});
+document.getElementById('q').addEventListener('input',render);
+render();
 </script>
 </body></html>
