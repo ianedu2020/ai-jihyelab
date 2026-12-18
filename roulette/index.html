@@ -278,11 +278,11 @@ function spin(){
   const a=TAU/n,target=Math.floor(Math.random()*n),off=(Math.random()-.5)*0.6;
   let fin=(-Math.PI/2-(target+0.5+off)*a)%TAU;if(fin<0)fin+=TAU;
   const start=S.rot%TAU;let delta=(fin-start)%TAU;if(delta<0)delta+=TAU;
-  const extra=delta+TAU*(38+Math.floor(Math.random()*4));
+  const extra=delta+TAU*(14+Math.floor(Math.random()*3));
   if(n===1){S.rot=fin;picked(0);return}
   spinning=true;S.rot=start;render();
   $('result').innerHTML='<div class="big">두구두구두구…</div>';
-  const dur=reduce?300:30000,t0=performance.now();
+  const dur=reduce?300:10000,t0=performance.now();
   const step=now=>{const p=Math.min(1,(now-t0)/dur);S.rot=start+extra*(1-Math.pow(1-p,4));draw();
     if(p<1)requestAnimationFrame(step);else{S.rot=fin;spinning=false;picked(target)}};
   requestAnimationFrame(step);
@@ -353,15 +353,15 @@ async function claw(){
   $('result').innerHTML='<div class="big">집게가 움직입니다…</div>';
   const W=mach.clientWidth,H=mach.clientHeight,sp=reduce?.05:1;
   const nm=S.left[Math.floor(Math.random()*S.left.length)],el=balls.get(nm);
-  for(let k=0;k<3;k++)await tween('x',W*(.3+Math.random()*.62),1100*sp);
+  for(let k=0;k<3;k++)await tween('x',W*(.3+Math.random()*.62),900*sp);
   const bx=parseFloat(el.style.left)+D/2,by=parseFloat(el.style.top)+D/2,y0=H*.05+11;
-  await tween('x',bx,1300*sp);
+  await tween('x',bx,1200*sp);
   $('result').innerHTML='<div class="big">내려갑니다… 두구두구</div>';
-  await tween('h',by-y0-G*.62,1400*sp);
-  grip.classList.add('closed');await wait(550*sp);
+  await tween('h',by-y0-G*.62,1300*sp);
+  grip.classList.add('closed');await wait(500*sp);
   el.classList.add('held');grip.appendChild(el);el.style.left=(G-D)/2+'px';el.style.top=(G*.62-D/2)+'px';
-  await tween('h',H*.04,1400*sp);
-  await tween('x',W*.13,1700*sp);
+  await tween('h',H*.04,1300*sp);
+  await tween('x',W*.13,1500*sp);
   grip.classList.remove('closed');
   const r=el.getBoundingClientRect(),m=mach.getBoundingClientRect(),top=r.top-m.top;
   mach.appendChild(el);el.style.left=(r.left-m.left)+'px';el.style.top=top+'px';
